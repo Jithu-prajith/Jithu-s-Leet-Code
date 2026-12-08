@@ -64,11 +64,13 @@
 | [0217-contains-duplicate](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0219-contains-duplicate-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1763-longest-nice-substring](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1763-longest-nice-substring) |
 ## Sliding Window
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0643-maximum-average-subarray-i) |
+| [1763-longest-nice-substring](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1763-longest-nice-substring) |
 ## Linked List
 |  |
 | ------- |
@@ -88,6 +90,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0020-valid-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1763-longest-nice-substring](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1763-longest-nice-substring) |
 ## Stack
 |  |
 | ------- |
@@ -97,4 +100,12 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0020-valid-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [1763-longest-nice-substring](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1763-longest-nice-substring) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1763-longest-nice-substring](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1763-longest-nice-substring) |
 <!---LeetCode Topics End-->
