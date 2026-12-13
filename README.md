@@ -108,4 +108,8 @@
 |  |
 | ------- |
 | [1763-longest-nice-substring](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1763-longest-nice-substring) |
+## Database
+|  |
+| ------- |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 <!---LeetCode Topics End-->
