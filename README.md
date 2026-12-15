@@ -9,6 +9,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0283-move-zeroes) |
@@ -53,6 +54,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0905-sort-array-by-parity) |
@@ -61,6 +63,7 @@
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0219-contains-duplicate-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -103,6 +106,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0169-majority-element) |
 | [1763-longest-nice-substring](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1763-longest-nice-substring) |
 ## Bit Manipulation
 |  |
@@ -112,4 +116,12 @@
 |  |
 | ------- |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
