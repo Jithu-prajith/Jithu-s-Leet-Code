@@ -18,6 +18,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0643-maximum-average-subarray-i) |
 | [0905-sort-array-by-parity](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0977-squares-of-a-sorted-array) |
+| [1046-last-stone-weight](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1046-last-stone-weight) |
 | [1480-running-sum-of-1d-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
@@ -124,4 +125,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0169-majority-element) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
