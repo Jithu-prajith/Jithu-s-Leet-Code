@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -63,6 +64,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0001-two-sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Jithu-prajith/Jithu-s-Leet-Code/tree/master/0217-contains-duplicate) |
